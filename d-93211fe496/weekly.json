@@ -3,7 +3,7 @@
     "2026-11-30",
     "2026-12-06"
   ],
-  "generated_at": "2026-12-08T09:08:58.408054+09:00",
+  "generated_at": "2026-12-09T11:20:39.559798+09:00",
   "totals": {
     "spend": 461877,
     "clicks": 251,
@@ -21,24 +21,24 @@
   ],
   "trends": [
     {
-      "keyword": "강남 웨딩홀",
-      "delta": -0.8
-    },
-    {
-      "keyword": "서초 웨딩홀",
-      "delta": -0.8
-    },
-    {
-      "keyword": "고속터미널 웨딩홀",
-      "delta": -0.8
-    },
-    {
       "keyword": "플렌티컨벤션",
-      "delta": -12.0
+      "delta": 6.7
     },
     {
       "keyword": "플렌티 웨딩",
-      "delta": -12.0
+      "delta": 6.7
+    },
+    {
+      "keyword": "강남 웨딩홀",
+      "delta": 0.3
+    },
+    {
+      "keyword": "서초 웨딩홀",
+      "delta": 0.3
+    },
+    {
+      "keyword": "고속터미널 웨딩홀",
+      "delta": 0.3
     },
     {
       "keyword": "단독홀 웨딩",
@@ -59,9 +59,9 @@
       {
         "question": "고속터미널 웨딩홀 추천",
         "results": 30,
-        "plenty": 9,
+        "plenty": 11,
         "topRival": "아펠가모",
-        "rivalHits": 5,
+        "rivalHits": 4,
         "need": 0,
         "state": "선점",
         "action": "선점 상태 — 기존 글을 월 1회 업데이트해 최신성만 유지하면 됩니다.",
@@ -110,11 +110,11 @@
         "question": "강남 단독홀 웨딩홀",
         "results": 30,
         "plenty": 0,
-        "topRival": "빌라드지디",
-        "rivalHits": 2,
-        "need": 3,
+        "topRival": "노블발렌티",
+        "rivalHits": 3,
+        "need": 4,
         "state": "부재",
-        "action": "「강남 단독홀 웨딩홀」를 제목에 그대로 넣은 블로그 글 발행부터 — 첫 두 줄에 직접 답변(위치·수용인원·특징), 본문은 Q&A 소제목. 빌라드지디 추월까지 3건 필요 — 글 발행 후 카페 후기 1건에 같은 문구가 언급되게 하세요.",
+        "action": "「강남 단독홀 웨딩홀」를 제목에 그대로 넣은 블로그 글 발행부터 — 첫 두 줄에 직접 답변(위치·수용인원·특징), 본문은 Q&A 소제목. 노블발렌티 추월까지 4건 필요 — 글 발행 후 카페 후기 1건에 같은 문구가 언급되게 하세요.",
         "g_answer": false,
         "g_plenty": 0,
         "g_topRival": "빌라드지디",
@@ -135,11 +135,11 @@
         "question": "반포 웨딩홀 추천",
         "results": 30,
         "plenty": 0,
-        "topRival": "아펠가모",
+        "topRival": "더컨벤션",
         "rivalHits": 12,
         "need": 13,
         "state": "부재",
-        "action": "「반포 웨딩홀 추천」를 제목에 그대로 넣은 블로그 글 발행부터 — 첫 두 줄에 직접 답변(위치·수용인원·특징), 본문은 Q&A 소제목. 아펠가모 추월까지 13건 필요 — 글 발행 후 카페 후기 1건에 같은 문구가 언급되게 하세요.",
+        "action": "「반포 웨딩홀 추천」를 제목에 그대로 넣은 블로그 글 발행부터 — 첫 두 줄에 직접 답변(위치·수용인원·특징), 본문은 Q&A 소제목. 더컨벤션 추월까지 13건 필요 — 글 발행 후 카페 후기 1건에 같은 문구가 언급되게 하세요.",
         "g_answer": true,
         "g_plenty": 0,
         "g_topRival": "더컨벤션",
@@ -159,12 +159,12 @@
       {
         "question": "서울 실내 단독홀 웨딩",
         "results": 30,
-        "plenty": 1,
-        "topRival": "엘리에나",
+        "plenty": 0,
+        "topRival": "아펠가모",
         "rivalHits": 1,
-        "need": 1,
-        "state": "열세",
-        "action": "기존 언급 글 1건의 제목·첫 문단에 「서울 실내 단독홀 웨딩」 문구가 정확히 들어가게 보강하고, 신규 글·카페 후기로 1건 추가 확보하면 엘리에나(1건)를 추월합니다.",
+        "need": 2,
+        "state": "부재",
+        "action": "「서울 실내 단독홀 웨딩」를 제목에 그대로 넣은 블로그 글 발행부터 — 첫 두 줄에 직접 답변(위치·수용인원·특징), 본문은 Q&A 소제목. 아펠가모 추월까지 2건 필요 — 글 발행 후 카페 후기 1건에 같은 문구가 언급되게 하세요.",
         "g_answer": true,
         "g_plenty": 0,
         "g_topRival": "노블발렌티",
@@ -201,10 +201,10 @@
         "results": 30,
         "plenty": 0,
         "topRival": "엘타워",
-        "rivalHits": 4,
-        "need": 5,
+        "rivalHits": 3,
+        "need": 4,
         "state": "부재",
-        "action": "「동시예식 웨딩홀 추천」를 제목에 그대로 넣은 블로그 글 발행부터 — 첫 두 줄에 직접 답변(위치·수용인원·특징), 본문은 Q&A 소제목. 엘타워 추월까지 5건 필요 — 글 발행 후 카페 후기 1건에 같은 문구가 언급되게 하세요.",
+        "action": "「동시예식 웨딩홀 추천」를 제목에 그대로 넣은 블로그 글 발행부터 — 첫 두 줄에 직접 답변(위치·수용인원·특징), 본문은 Q&A 소제목. 엘타워 추월까지 4건 필요 — 글 발행 후 카페 후기 1건에 같은 문구가 언급되게 하세요.",
         "g_answer": false,
         "g_plenty": 0,
         "g_topRival": "엘타워",
@@ -221,10 +221,10 @@
         "results": 30,
         "plenty": 0,
         "topRival": "그랜드하얏트",
-        "rivalHits": 2,
-        "need": 3,
+        "rivalHits": 1,
+        "need": 2,
         "state": "부재",
-        "action": "「호텔식 웨딩홀 서울」를 제목에 그대로 넣은 블로그 글 발행부터 — 첫 두 줄에 직접 답변(위치·수용인원·특징), 본문은 Q&A 소제목. 그랜드하얏트 추월까지 3건 필요 — 글 발행 후 카페 후기 1건에 같은 문구가 언급되게 하세요.",
+        "action": "「호텔식 웨딩홀 서울」를 제목에 그대로 넣은 블로그 글 발행부터 — 첫 두 줄에 직접 답변(위치·수용인원·특징), 본문은 Q&A 소제목. 그랜드하얏트 추월까지 2건 필요 — 글 발행 후 카페 후기 1건에 같은 문구가 언급되게 하세요.",
         "g_answer": false,
         "g_plenty": 0,
         "g_topRival": "소노펠리체",
@@ -241,10 +241,10 @@
         "results": 30,
         "plenty": 2,
         "topRival": "노블발렌티",
-        "rivalHits": 4,
-        "need": 3,
+        "rivalHits": 3,
+        "need": 2,
         "state": "열세",
-        "action": "기존 언급 글 2건의 제목·첫 문단에 「코스요리 웨딩홀 서울」 문구가 정확히 들어가게 보강하고, 신규 글·카페 후기로 3건 추가 확보하면 노블발렌티(4건)를 추월합니다.",
+        "action": "기존 언급 글 2건의 제목·첫 문단에 「코스요리 웨딩홀 서울」 문구가 정확히 들어가게 보강하고, 신규 글·카페 후기로 2건 추가 확보하면 노블발렌티(3건)를 추월합니다.",
         "g_answer": false,
         "g_plenty": 0,
         "g_topRival": "엘타워",
@@ -277,9 +277,9 @@
         "x_rivalHits": 1
       }
     ],
-    "mentioned_q": 5,
+    "mentioned_q": 4,
     "total_q": 10,
-    "next_step": "기존 언급 글 1건의 제목·첫 문단에 「서울 실내 단독홀 웨딩」 문구가 정확히 들어가게 보강하고, 신규 글·카페 후기로 1건 추가 확보하면 엘리에나(1건)를 추월합니다.",
+    "next_step": "기존 언급 글 2건의 제목·첫 문단에 「지방하객 많은 웨딩홀」 문구가 정확히 들어가게 보강하고, 신규 글·카페 후기로 1건 추가 확보하면 루이비스(2건)를 추월합니다.",
     "google_enabled": true,
     "google_measured_at": "2026-12-08",
     "chatgpt_enabled": true,
@@ -289,65 +289,65 @@
   },
   "ga4": {
     "enabled": true,
-    "since": "2026-11-10",
-    "until": "2026-12-07",
+    "since": "2026-11-11",
+    "until": "2026-12-08",
     "property_id": "536793119",
     "note": "",
     "totals": {
       "users": 1396,
-      "sessions": 1849,
-      "views": 2845,
-      "engagement": 65.4
+      "sessions": 1846,
+      "views": 2874,
+      "engagement": 65.7
     },
     "channels": [
       {
         "name": "검색(자연유입)",
         "raw": "Organic Search",
         "note": "",
-        "sessions": 742,
+        "sessions": 741,
         "users": 564
       },
       {
         "name": "다른 사이트 링크",
         "raw": "Referral",
         "note": "다른 웹사이트에 걸린 링크를 눌러 들어온 방문",
-        "sessions": 421,
-        "users": 280
+        "sessions": 422,
+        "users": 277
       },
       {
         "name": "직접 방문",
         "raw": "Direct",
         "note": "주소를 직접 입력하거나 즐겨찾기로 들어온 방문",
-        "sessions": 404,
-        "users": 347
+        "sessions": 409,
+        "users": 353
       },
       {
         "name": "검색광고",
         "raw": "Paid Search",
         "note": "",
-        "sessions": 200,
-        "users": 167
+        "sessions": 192,
+        "users": 165
       },
       {
         "name": "경로 확인 안 됨",
         "raw": "Unassigned",
         "note": "어디서 왔는지 신호가 없는 방문(앱·메신저 내부 브라우저, 보안 설정 등). 측정 초기에 특히 많습니다",
-        "sessions": 42,
-        "users": 39
+        "sessions": 40,
+        "users": 38
       },
       {
         "name": "AI Assistant",
         "raw": "AI Assistant",
         "note": "",
         "sessions": 33,
-        "users": 26
+        "users": 25
       },
       {
         "name": "SNS",
         "raw": "Organic Social",
         "note": "",
-        "sessions": 18,
-        "users": 17
+        "sessions": 16,
+        "users": 15
       }
     ],
     "sources": [
@@ -355,49 +355,49 @@
         "label": "직접 방문 (주소 입력·즐겨찾기)",
         "source": "(direct)",
         "medium": "(none)",
-        "sessions": 404
+        "sessions": 409
       },
       {
         "label": "구글 (검색)",
         "source": "google",
         "medium": "organic",
-        "sessions": 281
+        "sessions": 274
       },
       {
         "label": "네이버 검색 (링크)",
         "source": "m.search.naver.com",
         "medium": "referral",
-        "sessions": 232
+        "sessions": 236
       },
       {
         "label": "네이버 (검색)",
         "source": "naver",
         "medium": "organic",
-        "sessions": 211
+        "sessions": 213
       },
       {
         "label": "네이버 (검색광고)",
         "source": "naver",
         "medium": "cpc",
-        "sessions": 200
+        "sessions": 192
       },
       {
         "label": "네이버 지도·플레이스 (링크)",
         "source": "pcmap.place.naver.com",
         "medium": "referral",
-        "sessions": 193
+        "sessions": 183
       },
       {
         "label": "balsong.com (링크)",
         "source": "balsong.com",
         "medium": "referral",
-        "sessions": 155
+        "sessions": 159
       },
       {
         "label": "theplenty.github.io (링크)",
         "source": "theplenty.github.io",
         "medium": "referral",
-        "sessions": 42
+        "sessions": 51
       },
       {
         "label": "ChatGPT (AI 답변)",
@@ -418,16 +418,16 @@
         "sessions": 13
       },
       {
-        "label": "확인 안 됨",
-        "source": "(not set)",
-        "medium": "(not set)",
-        "sessions": 10
-      },
-      {
         "label": "balsong.net (링크)",
         "source": "balsong.net",
         "medium": "referral",
         "sessions": 10
+      },
+      {
+        "label": "확인 안 됨",
+        "source": "(not set)",
+        "medium": "(not set)",
+        "sessions": 9
       },
       {
         "label": "saramin.co.kr (링크)",
@@ -440,32 +440,32 @@
       {
         "name": "홈",
         "path": "/",
-        "views": 1643
+        "views": 1648
       },
       {
         "name": "대관 가능일 확인",
         "path": "/schedule/",
-        "views": 761
+        "views": 769
       },
       {
         "name": "오시는 길·주차",
         "path": "/location/",
-        "views": 127
+        "views": 123
       },
       {
         "name": "FAQ",
         "path": "/faq/",
-        "views": 56
+        "views": 60
       },
       {
         "name": "웨딩홀 안내",
         "path": "/hall/",
-        "views": 48
+        "views": 59
       },
       {
         "name": "기업행사·컨퍼런스",
         "path": "/convention/",
-        "views": 40
+        "views": 43
       },
       {
         "name": "호텔식·코스요리 안내",
@@ -475,12 +475,12 @@
       {
         "name": "지방 하객 교통·주차 안내",
         "path": "/access/",
-        "views": 32
+        "views": 35
       },
       {
         "name": "어두운 웨딩홀 안내",
         "path": "/dark-hall/",
-        "views": 32
+        "views": 33
       },
       {
         "name": "고객 전용 예식 안내 페이지",
@@ -489,11 +489,6 @@
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-10",
-        "sessions": 86,
-        "users": 68
-      },
       {
         "date": "2026-11-11",
         "sessions": 82,
@@ -626,8 +621,13 @@
       },
       {
         "date": "2026-12-07",
-        "sessions": 134,
+        "sessions": 133,
         "users": 115
+      },
+      {
+        "date": "2026-12-08",
+        "sessions": 82,
+        "users": 70
       }
     ],
     "tracked": [
@@ -659,8 +659,8 @@
         "group": "검색광고",
         "name": "웨딩 광고 · 메인 키워드",
         "where": "어두운홀·동시예식·고속터미널·서초 등 주력 키워드 그룹",
-        "sessions": 72,
-        "engaged": 50,
+        "sessions": 69,
+        "engaged": 47,
         "kakao": 3
       },
       {
@@ -675,16 +675,16 @@
         "group": "검색광고",
         "name": "웨딩 광고 · 강남웨딩홀",
         "where": "강남웨딩홀·강남예식장 그룹",
-        "sessions": 48,
-        "engaged": 38,
+        "sessions": 45,
+        "engaged": 36,
         "kakao": 3
       },
       {
         "group": "검색광고",
         "name": "광고 아래 「웨딩홀」 링크",
         "where": "웨딩 광고 밑 글자·사진 링크",
-        "sessions": 30,
-        "engaged": 13,
+        "sessions": 32,
+        "engaged": 14,
         "kakao": 2
       },
       {
@@ -699,8 +699,8 @@
         "group": "검색광고",
         "name": "기업행사 광고",
         "where": "미팅·세미나·컨퍼런스 그룹",
-        "sessions": 29,
-        "engaged": 16,
+        "sessions": 25,
+        "engaged": 14,
         "kakao": 0
       }
     ]
@@ -708,13 +708,13 @@
   "gsc": {
     "enabled": true,
     "site": "https://plentyconvention.tistory.com/",
-    "since": "2026-11-08",
-    "until": "2026-12-05",
+    "since": "2026-11-09",
+    "until": "2026-12-06",
     "totals": {
-      "clicks": 26,
-      "impressions": 447,
+      "clicks": 27,
+      "impressions": 469,
       "ctr": 5.8,
-      "position": 11.8
+      "position": 11.9
     },
     "queries": [
       {
@@ -726,8 +726,8 @@
       {
         "query": "2시 30분 결혼식 식사",
         "clicks": 0,
-        "impressions": 11,
-        "position": 6.3
+        "impressions": 12,
+        "position": 6.1
       },
       {
         "query": "2시 결혼식 식사",
@@ -838,12 +838,12 @@
         "position": 7
       }
     ],
-    "hidden_impressions": 402,
+    "hidden_impressions": 423,
     "pages": [
       {
         "no": "44",
         "clicks": 3,
-        "impressions": 91,
+        "impressions": 95,
         "position": 7.3,
         "title": "혼주석·가족석 배치, 결혼식 좌석은 어떻게 정하나요?",
         "url": "https://plentyconvention.tistory.com/44"
@@ -851,16 +851,16 @@
       {
         "no": "49",
         "clicks": 2,
-        "impressions": 53,
-        "position": 16.3,
+        "impressions": 56,
+        "position": 16.8,
         "title": "결혼식 식사 시작 시간, 어떤 기준으로 비교하면 되나요",
         "url": "https://plentyconvention.tistory.com/49"
       },
       {
         "no": "58",
-        "clicks": 9,
+        "clicks": 10,
         "impressions": 48,
-        "position": 4.7,
+        "position": 4.6,
         "title": "가톨릭대 동문 웨딩 할인, 하객 입장에서 본 실제 모습",
         "url": "https://plentyconvention.tistory.com/58"
       },
@@ -875,10 +875,18 @@
       {
         "no": "47",
         "clicks": 0,
-        "impressions": 18,
-        "position": 34.6,
+        "impressions": 17,
+        "position": 36.4,
         "title": "결혼식 보증인원 변경, 실제 웨딩홀 기준으로 설명드립니다",
         "url": "https://plentyconvention.tistory.com/47"
+      },
+      {
+        "no": "13",
+        "clicks": 0,
+        "impressions": 15,
+        "position": 9.7,
+        "title": "반포 웨딩홀 추천, 서초 플렌티컨벤션이 답이 되는 이유",
+        "url": "https://plentyconvention.tistory.com/13"
       },
       {
         "no": "30",
@@ -889,17 +897,9 @@
         "url": "https://plentyconvention.tistory.com/30"
       },
       {
-        "no": "13",
-        "clicks": 0,
-        "impressions": 13,
-        "position": 9.3,
-        "title": "반포 웨딩홀 추천, 서초 플렌티컨벤션이 답이 되는 이유",
-        "url": "https://plentyconvention.tistory.com/13"
-      },
-      {
         "no": "72",
         "clicks": 0,
-        "impressions": 12,
+        "impressions": 13,
         "position": 8.7,
         "title": "웨딩홀 음료 주류 추가 정산, 어떤 기준으로 비교하면 되나요",
         "url": "https://plentyconvention.tistory.com/72"
@@ -907,18 +907,18 @@
       {
         "no": "16",
         "clicks": 0,
-        "impressions": 11,
-        "position": 4.2,
+        "impressions": 12,
+        "position": 4.6,
         "title": "고속터미널 웨딩홀 추천, 이 기준으로 고르면 됩니다",
         "url": "https://plentyconvention.tistory.com/16"
       },
       {
-        "no": "43",
+        "no": "52",
         "clicks": 0,
-        "impressions": 10,
-        "position": 18.9,
-        "title": "코스요리 웨딩홀, 하객 입장에서 본 실제 모습",
-        "url": "https://plentyconvention.tistory.com/43"
+        "impressions": 12,
+        "position": 7.2,
+        "title": "서울 실내 단독홀 웨딩 한 번에 이해하기",
+        "url": "https://plentyconvention.tistory.com/52"
       }
     ]
   }
