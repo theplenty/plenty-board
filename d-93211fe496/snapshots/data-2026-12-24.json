@@ -1,0 +1,872 @@
+{
+  "meta": {
+    "day": "2026-12-24",
+    "generated_at": "2026-12-25T09:05:20.168671+09:00",
+    "brand": "PLENTY CONVENTION",
+    "slogan": "for the every plenty moments"
+  },
+  "kpi": {
+    "cost": 18030.0,
+    "clicks": 21.0,
+    "conv": 1.0,
+    "cpa": 18030,
+    "ctr": 2.86,
+    "cpc": 858,
+    "cost_delta": -54,
+    "clicks_delta": -16,
+    "cpc_delta": -46,
+    "cpa_delta": null,
+    "glossary": {
+      "ctr": "100회 노출당 2.9회 클릭",
+      "cpc": "클릭 1회 당 858원",
+      "cpa": "전환(문의·예약) 1건당 광고비 18,030원"
+    }
+  },
+  "adTrend": {
+    "dates": [
+      "12-18",
+      "12-19",
+      "12-20",
+      "12-21",
+      "12-22",
+      "12-23",
+      "12-24"
+    ],
+    "cost": [
+      49820.0,
+      66671.0,
+      86712.0,
+      42473.0,
+      24471.0,
+      39561.0,
+      18030.0
+    ],
+    "clicks": [
+      39.0,
+      62.0,
+      53.0,
+      31.0,
+      31.0,
+      25.0,
+      21.0
+    ]
+  },
+  "cumulative": [
+    {
+      "date": "2026-12-24",
+      "cost": 18030.0,
+      "clicks": 21.0,
+      "conv": 1.0,
+      "negative": 0
+    },
+    {
+      "date": "2026-12-23",
+      "cost": 39561.0,
+      "clicks": 25.0,
+      "conv": 0.0,
+      "negative": 0
+    },
+    {
+      "date": "2026-12-22",
+      "cost": 24471.0,
+      "clicks": 31.0,
+      "conv": 0.0,
+      "negative": 0
+    },
+    {
+      "date": "2026-12-21",
+      "cost": 42473.0,
+      "clicks": 31.0,
+      "conv": 0.0,
+      "negative": 0
+    },
+    {
+      "date": "2026-12-20",
+      "cost": 86712.0,
+      "clicks": 53.0,
+      "conv": 0.0,
+      "negative": 0
+    },
+    {
+      "date": "2026-12-19",
+      "cost": 66671.0,
+      "clicks": 62.0,
+      "conv": 0.0,
+      "negative": 0
+    },
+    {
+      "date": "2026-12-18",
+      "cost": 49820.0,
+      "clicks": 39.0,
+      "conv": 2.0,
+      "negative": 0
+    },
+    {
+      "date": "2026-12-17",
+      "cost": 58578.0,
+      "clicks": 23.0,
+      "conv": 0.0,
+      "negative": 0
+    },
+    {
+      "date": "2026-12-16",
+      "cost": 61330.0,
+      "clicks": 31.0,
+      "conv": 1.0,
+      "negative": 0
+    },
+    {
+      "date": "2026-12-15",
+      "cost": 38055.0,
+      "clicks": 31.0,
+      "conv": 0.0,
+      "negative": 0
+    }
+  ],
+  "trends": [
+    {
+      "keyword": "단독홀 웨딩",
+      "delta": -3.7
+    },
+    {
+      "keyword": "단독예식",
+      "delta": -3.7
+    },
+    {
+      "keyword": "어두운 웨딩홀",
+      "delta": -3.7
+    },
+    {
+      "keyword": "강남 웨딩홀",
+      "delta": -18.3
+    },
+    {
+      "keyword": "서초 웨딩홀",
+      "delta": -18.3
+    },
+    {
+      "keyword": "본식",
+      "delta": 0,
+      "mentions": 8
+    },
+    {
+      "keyword": "웨딩박람회",
+      "delta": 0,
+      "mentions": 6
+    },
+    {
+      "keyword": "결혼준비",
+      "delta": 0,
+      "mentions": 5
+    }
+  ],
+  "actions": [
+    "➕ 새 키워드 추가 검토: \"본식\", \"웨딩박람회\", \"당일\", \"가지\" — 검색 트렌드 상승 중인데 우리가 광고 안 하고 있음"
+  ],
+  "reputation": {
+    "stats": {
+      "total": 27,
+      "positive": 20,
+      "negative": 0,
+      "high": 0,
+      "med": 0
+    },
+    "trend": {
+      "dates": [
+        "12-18",
+        "12-19",
+        "12-20",
+        "12-21",
+        "12-22",
+        "12-23",
+        "12-24"
+      ],
+      "positive": [
+        21,
+        21,
+        22,
+        21,
+        21,
+        19,
+        20
+      ],
+      "negative": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "posts": [
+      {
+        "title": "[하객후기] 서초/반포 웨딩홀 | 너무 예뻤던 고터 플렌티 컨벤션 (어....",
+        "url": "https://blog.naver.com/sukyruky/224521713834",
+        "sentiment": "positive",
+        "channel": "blog",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "서초.반포웨딩홀 플렌티컨벤션 상담 후기",
+        "url": "https://blog.naver.com/asdora1/224508867023",
+        "sentiment": "positive",
+        "channel": "blog",
+        "date": "2026-12-08"
+      },
+      {
+        "title": "플렌티컨벤션에서 예식 해보신 분?",
+        "url": "https://cafe.naver.com/directwedding/9694945",
+        "sentiment": "positive",
+        "channel": "cafe",
+        "date": ""
+      },
+      {
+        "title": "플랜티 컨벤션 웨딩홀 투어 후기",
+        "url": "https://cafe.naver.com/poohstory/382340",
+        "sentiment": "positive",
+        "channel": "cafe",
+        "date": ""
+      },
+      {
+        "title": "플렌티컨벤션 27년 4-9월 잔여예식 특별 프로모션 안내: 견적/식대 할인, 테....",
+        "url": "https://cafe.naver.com/makemywedding/686859",
+        "sentiment": "neutral",
+        "channel": "cafe",
+        "date": ""
+      },
+      {
+        "title": "반포 플렌티컨벤션 화환배달, 혼주님도 좋아하는 넉넉한 3단 결혼식 꽃배달",
+        "url": "https://cafe.naver.com/15443789/311",
+        "sentiment": "neutral",
+        "channel": "cafe",
+        "date": ""
+      },
+      {
+        "title": "플렌티컨벤션 계약 생생후기",
+        "url": "https://cafe.naver.com/makemywedding/686351",
+        "sentiment": "positive",
+        "channel": "cafe",
+        "date": ""
+      },
+      {
+        "title": "플렌티컨벤션 아이폰 스냅 추천｜빈티지 감성 이제스냅(e.jae_snap) 계약 후기",
+        "url": "https://cafe.naver.com/wewiu/51101",
+        "sentiment": "positive",
+        "channel": "cafe",
+        "date": ""
+      },
+      {
+        "title": "플렌티컨벤션 상담&amp;홀투어 솔직후기",
+        "url": "https://cafe.naver.com/crc61class/194169",
+        "sentiment": "positive",
+        "channel": "cafe",
+        "date": ""
+      },
+      {
+        "title": "플렌티컨벤션",
+        "url": "https://cafe.naver.com/poohstory/368306",
+        "sentiment": "positive",
+        "channel": "cafe",
+        "date": ""
+      },
+      {
+        "title": "플렌티컨벤션 솔직 하객 후기!",
+        "url": "https://cafe.naver.com/crc61class/192410",
+        "sentiment": "positive",
+        "channel": "cafe",
+        "date": ""
+      },
+      {
+        "title": "플렌티컨벤션 상담 후기",
+        "url": "https://cafe.naver.com/makemywedding/679728",
+        "sentiment": "positive",
+        "channel": "cafe",
+        "date": ""
+      },
+      {
+        "title": "플렌티컨벤션 상담 후기 !",
+        "url": "https://cafe.naver.com/ssekzoa/687628",
+        "sentiment": "positive",
+        "channel": "cafe",
+        "date": ""
+      },
+      {
+        "title": "플렌티컨벤션 어떠세요???",
+        "url": "https://cafe.naver.com/makemywedding/678837",
+        "sentiment": "neutral",
+        "channel": "cafe",
+        "date": ""
+      }
+    ]
+  },
+  "insta": {
+    "followers": 589,
+    "reach": 303,
+    "engagement": 13,
+    "views": 550,
+    "likes": 7,
+    "comments": 6,
+    "saves": 0,
+    "topPosts": [
+      {
+        "caption": "💐 𝑷𝒍𝒆𝒏𝒕𝒚 𝑾𝒆𝒅𝒅𝒊𝒏𝒈 𝑭𝒍𝒐𝒘𝒆𝒓 💐 당신을 위한 단 하나의 커스텀 웨딩  플렌티컨벤션에서 준비하는 프라이빗 호텔식 동시예식  ✔️전체",
+        "url": "https://www.instagram.com/p/DhRfbROE4Oe/",
+        "engagement": 5,
+        "likes": 3
+      },
+      {
+        "caption": "자리를 옮기지 않고 이어지는 특별한 순간✨  𝑽𝒆𝒏𝒖𝒆 𝒃𝒚. #플렌티컨벤션 𝑭𝒍𝒐𝒘𝒆𝒓 𝒃𝒚. #그래머시플라워웨딩  플렌티컨벤션에서 준비하는 ",
+        "url": "https://www.instagram.com/p/DhEqE_tk8q5/",
+        "engagement": 4,
+        "likes": 2
+      },
+      {
+        "caption": "💐 𝑷𝒍𝒆𝒏𝒕𝒚 𝑾𝒆𝒅𝒅𝒊𝒏𝒈 𝑭𝒍𝒐𝒘𝒆𝒓 💐 당신을 위한 단 하나의 커스텀 웨딩  𝑽𝒆𝒏𝒖𝒆 𝒃𝒚. #플렌티컨벤션 𝑭𝒍𝒐𝒘𝒆𝒓 𝒃𝒚. #그래머",
+        "url": "https://www.instagram.com/reel/DhMYRcczgIw/",
+        "engagement": 4,
+        "likes": 2
+      },
+      {
+        "caption": "",
+        "url": "",
+        "engagement": 0,
+        "likes": 0
+      }
+    ]
+  },
+  "market": {
+    "season": {
+      "label": "연말 (프로포즈 시즌)",
+      "phase": "pre",
+      "traits": "프로포즈·상견례 집중 — '결혼 결심'이 일어나는 달. 1~2월 검색 폭증의 예고편",
+      "strategy": [
+        "연말 상견례 수요 — 상견례 장소 콘텐츠와 웨딩홀 투어 연결",
+        "1월 웨딩박람회 시즌 직전 — 박람회 비교 체크리스트 콘텐츠 미리 발행 (1월 검색 유입 선점)",
+        "🔥 오늘의 화제어 「예복」 — 브리프·광고 소재로 검토 (커뮤니티 언급 상승)"
+      ],
+      "next_label": "연초 (계획·박람회 시즌)"
+    },
+    "summary": [
+      {
+        "group": "플렌티 (브랜드)",
+        "keywords": [
+          "플렌티컨벤션",
+          "플렌티웨딩",
+          "플렌티 웨딩홀"
+        ],
+        "avg": 6.4,
+        "latest": 2.6,
+        "delta_pct": -0.1
+      },
+      {
+        "group": "웨딩홀 시장 (전국)",
+        "keywords": [
+          "웨딩홀",
+          "결혼식장",
+          "웨딩홀투어"
+        ],
+        "avg": 36.0,
+        "latest": 19.6,
+        "delta_pct": -0.8
+      },
+      {
+        "group": "결혼 준비 시장",
+        "keywords": [
+          "스드메",
+          "웨딩박람회",
+          "결혼준비"
+        ],
+        "avg": 77.3,
+        "latest": 52.0,
+        "delta_pct": -15.8
+      },
+      {
+        "group": "지역 시장 (강남권)",
+        "keywords": [
+          "강남 웨딩홀",
+          "서초 웨딩홀",
+          "고속터미널 웨딩홀"
+        ],
+        "avg": 9.8,
+        "latest": 6.7,
+        "delta_pct": -0.1
+      },
+      {
+        "group": "경쟁 브랜드",
+        "keywords": [
+          "엘타워 웨딩홀",
+          "엘리에나호텔",
+          "더컨벤션 웨딩"
+        ],
+        "avg": 55.8,
+        "latest": 31.2,
+        "delta_pct": -20.4
+      }
+    ],
+    "period": [
+      "2026-11-25",
+      "2026-12-24"
+    ],
+    "insights": [
+      "브랜드 검색량은 '웨딩홀' 시장 검색량의 17.78% 수준 (같은 데이터랩 스케일 기준).",
+      "✅ 브랜드 성장률(-0.1%)이 시장(-0.8%)을 0.7%p 앞섬 — 현재 콘텐츠/광고 방향 유지.",
+      "시장 그룹 「결혼 준비 시장」 -15.8% 하락 (키워드: 스드메, 웨딩박람회, 결혼준비)",
+      "시장 그룹 「웨딩홀 시장 (전국)」 -0.8% 하락 (키워드: 웨딩홀, 결혼식장, 웨딩홀투어)",
+      "🔥 이번 주 커뮤니티 화제어: 「본식」(8건) · 「웨딩박람회」(6건) · 「결혼준비」(5건) — 블로그·카페 최신 글 제목 분석"
+    ],
+    "topics": [
+      {
+        "topic": "연말 상견례와 웨딩홀 투어 동선",
+        "keywords": [
+          "상견례 장소",
+          "강남 상견례"
+        ],
+        "angle": "연말 (프로포즈 시즌) 시점 콘텐츠 — 프로포즈·상견례 집중 — '결혼 결심'이 일어나는 달. 1~2월 검색 폭증의 예고편",
+        "why": "시즌 캘린더 (연말 (프로포즈 시즌))"
+      },
+      {
+        "topic": "프로포즈 받고 가장 먼저 할 일",
+        "keywords": [
+          "결혼준비",
+          "결혼준비 순서",
+          "프로포즈"
+        ],
+        "angle": "연말 (프로포즈 시즌) 시점 콘텐츠 — 프로포즈·상견례 집중 — '결혼 결심'이 일어나는 달. 1~2월 검색 폭증의 예고편",
+        "why": "시즌 캘린더 (연말 (프로포즈 시즌))"
+      },
+      {
+        "topic": "「예복」 이야기 — 지금 예비부부가 검색하는 것",
+        "keywords": [
+          "예복",
+          "본식",
+          "웨딩박람회"
+        ],
+        "angle": "커뮤니티 화제어를 플렌티 검증 강점과 연결한 시의성 콘텐츠",
+        "why": "블로그·카페 최신 글 5건에서 언급"
+      },
+      {
+        "topic": "[선행] 새해 결혼 계획 로드맵",
+        "keywords": [
+          "결혼준비",
+          "웨딩박람회",
+          "올해 결혼"
+        ],
+        "angle": "다음 시즌(연초 (계획·박람회 시즌)) 검색 수요 선점 — 지금 발행해야 그때 검색에 걸림",
+        "why": "다음 시즌 = 연초 (계획·박람회 시즌)"
+      }
+    ],
+    "opportunity": [
+      {
+        "keyword": "본식",
+        "reason": "검색 트렌드 상승 중인데 우리 광고에 없음"
+      },
+      {
+        "keyword": "웨딩박람회",
+        "reason": "검색 트렌드 상승 중인데 우리 광고에 없음"
+      },
+      {
+        "keyword": "당일",
+        "reason": "검색 트렌드 상승 중인데 우리 광고에 없음"
+      },
+      {
+        "keyword": "가지",
+        "reason": "검색 트렌드 상승 중인데 우리 광고에 없음"
+      }
+    ],
+    "underperforming": []
+  },
+  "competitor": {
+    "asof": "2026-12-25",
+    "competitors": [
+      {
+        "name": "엘리에나 호텔",
+        "exposure": [],
+        "promos": [
+          {
+            "title": "어린이 페이스페인팅 출장, 강남 엘리에나호텔 연말파티에서 그린 ....",
+            "url": "https://blog.naver.com/rmceo/224529102251",
+            "date": "2026-12-24",
+            "channel": "blog"
+          },
+          {
+            "title": "[강남기업행사] 한 해의 성과를 빛내는 엘리에나호텔 연말행사 &amp; 송....",
+            "url": "https://blog.naver.com/hotel_eliena/224528945410",
+            "date": "2026-12-24",
+            "channel": "blog"
+          },
+          {
+            "title": "엘리에나호텔 2부 퇴장곡 Mai più così lontanoㅣ결혼식 행진곡 추천ㅣ....",
+            "url": "https://blog.naver.com/vibratomusic/224528391422",
+            "date": "2026-12-23",
+            "channel": "blog"
+          },
+          {
+            "title": "강남 연말모임 어디서 하지? 작년에도 반했던 엘리에나 호텔 '까사 ....",
+            "url": "https://blog.naver.com/hcl921127/224527197896",
+            "date": "2026-12-22",
+            "channel": "blog"
+          },
+          {
+            "title": "강남 엘리에나 호텔 결혼식 하객 후기, 창문이 열리는 순간 너무 예....",
+            "url": "https://blog.naver.com/ghkdxodud0602/224524077056",
+            "date": "2026-12-20",
+            "channel": "blog"
+          }
+        ],
+        "posts": [
+          {
+            "title": "프시케스냅 | 강남 엘리에나 호텔 그랜드볼룸 홀 본식 촬영 후기",
+            "url": "https://blog.naver.com/psyche___snap/224529986714",
+            "date": "2026-12-25",
+            "channel": "blog"
+          },
+          {
+            "title": "[  w1 ] 어두운 웨딩홀 고민 일기 (더링크·엘리에나·엘타워)",
+            "url": "https://blog.naver.com/suite_log_/224529392093",
+            "date": "2026-12-24",
+            "channel": "blog"
+          },
+          {
+            "title": "엘리에나 호텔 웨딩 다녀왔어요, 강남 2층 컨벤션홀 하객 코스요리....",
+            "url": "https://blog.naver.com/991kdh/224528970197",
+            "date": "2026-12-24",
+            "channel": "blog"
+          },
+          {
+            "title": "엘리에나 호텔 오마카세까지 즐기는 서울 기념일 호캉스",
+            "url": "https://blog.naver.com/hs03402/224529216167",
+            "date": "2026-12-24",
+            "channel": "blog"
+          },
+          {
+            "title": "[엘리에나 호텔웨딩 하객 상세후기] 가방순이 | 임페리얼홀 | 식사 ....",
+            "url": "https://blog.naver.com/hyellong/224528630932",
+            "date": "2026-12-24",
+            "channel": "blog"
+          }
+        ]
+      },
+      {
+        "name": "엘타워",
+        "exposure": [
+          "서초 웨딩홀",
+          "양재 웨딩홀"
+        ],
+        "promos": [
+          {
+            "title": "[정보공유] 2027년 6월 이후 견적공유 ｜ 엘타워(오르체홀)",
+            "url": "https://blog.naver.com/here_by_yeon/224529009566",
+            "date": "2026-12-24",
+            "channel": "blog"
+          },
+          {
+            "title": "기업 송년회 타로 상담 이벤트 후기｜양재 엘타워 기업 행사 출강",
+            "url": "https://blog.naver.com/tarotland/224528351629",
+            "date": "2026-12-23",
+            "channel": "blog"
+          },
+          {
+            "title": "W1. 프로 J 신부의 웨딩홀 찾기 | 양재 엘타워 상담 후기, 견적",
+            "url": "https://blog.naver.com/onlyformj_/224525900465",
+            "date": "2026-12-22",
+            "channel": "blog"
+          },
+          {
+            "title": "강남에서 소규모예식 준비하기 ②엘타워 엘하우스홀 투어후기",
+            "url": "https://blog.naver.com/stealmight/224525295408",
+            "date": "2026-12-21",
+            "channel": "blog"
+          },
+          {
+            "title": "양재 엘타워 디오디아 2.0 뷔페 평일 후기, 가격 및 주차 총정리",
+            "url": "https://blog.naver.com/heeny08_/224519886330",
+            "date": "2026-12-17",
+            "channel": "blog"
+          }
+        ],
+        "posts": [
+          {
+            "title": "[서울 서초] 양재동 결혼식장 &quot;엘타워 그랜드홀&quot; 먹어봄",
+            "url": "https://blog.naver.com/happy_pinkshoes/224529841383",
+            "date": "2026-12-24",
+            "channel": "blog"
+          },
+          {
+            "title": "양재 엘타워 그레이스홀 결혼식 하객 후기, 코스요리·주차 2시간 무....",
+            "url": "https://blog.naver.com/cc0503hh/224529130597",
+            "date": "2026-12-24",
+            "channel": "blog"
+          },
+          {
+            "title": "[견적당일 공유] 양재 엘타워 웨딩홀 후기 (그레이스홀 · 오르체홀 ....",
+            "url": "https://blog.naver.com/nu_jiin/224528422570",
+            "date": "2026-12-23",
+            "channel": "blog"
+          },
+          {
+            "title": "양재 엘타워 ｜ 전채 세비체부터 안심 스테이크·전복, 잔치국수, 디....",
+            "url": "https://blog.naver.com/bbman0909/224528081282",
+            "date": "2026-12-23",
+            "channel": "blog"
+          },
+          {
+            "title": "하객 많은 예신부부 주목! 400석 어두운홀, 양재 엘타워 7층 그랜드홀....",
+            "url": "https://blog.naver.com/kmstwin2/224526873373",
+            "date": "2026-12-22",
+            "channel": "blog"
+          }
+        ]
+      },
+      {
+        "name": "그랜드힐컨벤션",
+        "exposure": [],
+        "promos": [
+          {
+            "title": "삼성역에 위치한 그랜드힐컨벤션 투어 후기(27년 하반기 견적공유o)",
+            "url": "https://blog.naver.com/wadaaa_/224528001170",
+            "date": "2026-12-23",
+            "channel": "blog"
+          },
+          {
+            "title": "그랜드힐컨벤션 사브리나홀 본식 웨딩카 후기 플로리아홀 그랜드볼....",
+            "url": "https://blog.naver.com/k-baum/224528309699",
+            "date": "2026-12-23",
+            "channel": "blog"
+          },
+          {
+            "title": "그랜드힐컨벤션 라온필름 본식 DVD 계약 후기",
+            "url": "https://blog.naver.com/dmsgml_08/224525619806",
+            "date": "2026-12-21",
+            "channel": "blog"
+          },
+          {
+            "title": "그랜드힐컨벤션 본식스냅 더라운지 아리아나그라피 2인(짝꿍코드 27....",
+            "url": "https://blog.naver.com/dmsgml_08/224525509383",
+            "date": "2026-12-21",
+            "channel": "blog"
+          },
+          {
+            "title": "그랜드힐 컨벤션 2층 사브리나홀 본식 솔직 후기 ✨ (11월 토요일 오....",
+            "url": "https://blog.naver.com/white_jam/224525178361",
+            "date": "2026-12-21",
+            "channel": "blog"
+          }
+        ],
+        "posts": [
+          {
+            "title": "그랜드힐컨벤션 결혼식 축하화환 결혼화환 예식화환ㅣ플라워즈마....",
+            "url": "https://blog.naver.com/aplusboo/224525937710",
+            "date": "2026-12-22",
+            "channel": "blog"
+          },
+          {
+            "title": "그랜드힐컨벤션 플로리아홀 본식스냅 작가후기 | 어두운 홀 강한 역....",
+            "url": "https://blog.naver.com/jinlog_-/224520066615",
+            "date": "2026-12-17",
+            "channel": "blog"
+          },
+          {
+            "title": "삼성역 그랜드힐컨벤션 답사기 | 플로리아·사브리나·그랜드볼룸, 3....",
+            "url": "https://blog.naver.com/zzrlafkfl/224519296590",
+            "date": "2026-12-16",
+            "channel": "blog"
+          },
+          {
+            "title": "그랜드힐컨벤션 본식스냅 촬영후기 | 디어데이스냅 삼성역 서브스....",
+            "url": "https://blog.naver.com/real-lee/224517679674",
+            "date": "2026-12-15",
+            "channel": "blog"
+          },
+          {
+            "title": "그랜드힐컨벤션 아이폰스냅 후기｜강남 웨딩홀 본식스냅",
+            "url": "https://blog.naver.com/yuar_snap/224517678643",
+            "date": "2026-12-15",
+            "channel": "blog"
+          }
+        ]
+      },
+      {
+        "name": "플로팅아일랜드",
+        "exposure": [
+          "양재 웨딩홀"
+        ],
+        "promos": [
+          {
+            "title": "W.02 세빛섬 플로팅아일랜드 웨딩홀 투어 후기｜2027년 성수기 견적 ....",
+            "url": "https://blog.naver.com/thehuiedit_/224523509665",
+            "date": "2026-12-20",
+            "channel": "blog"
+          },
+          {
+            "title": "반포 한강뷰 웨딩홀 플로팅아일랜드 코스요리 메뉴 구성과 동시예....",
+            "url": "https://blog.naver.com/jihe960/224521389978",
+            "date": "2026-12-18",
+            "channel": "blog"
+          },
+          {
+            "title": "플로팅 아일랜드 웨딩홀 투어 및 2027년 견적 공유",
+            "url": "https://blog.naver.com/jyayoung_612/224513926588",
+            "date": "2026-12-12",
+            "channel": "blog"
+          },
+          {
+            "title": "[결혼준비18] 플로팅아일랜드 예식 엘리웨딩 축의대 계약 후기,짝꿍....",
+            "url": "https://blog.naver.com/seonii_zip/224509489757",
+            "date": "2026-12-09",
+            "channel": "blog"
+          },
+          {
+            "title": "반포 세빛둥둥섬 플로팅아일랜드 27년 견적 공유 식대 가격 대관료 ....",
+            "url": "https://blog.naver.com/shineyura/224507899476",
+            "date": "2026-12-08",
+            "channel": "blog"
+          }
+        ],
+        "posts": [
+          {
+            "title": "한강 위에서 결혼하면 ..... | 한강웨딩홀 세빛섬 플로팅아일랜드",
+            "url": "https://blog.naver.com/symphony78/224529306304",
+            "date": "2026-12-24",
+            "channel": "blog"
+          },
+          {
+            "title": "플로팅아일랜드 본식영상 본식dvdㅣ룩어라운드필름 수석실장촬영 ....",
+            "url": "https://blog.naver.com/lookaround82/224527727241",
+            "date": "2026-12-23",
+            "channel": "blog"
+          },
+          {
+            "title": "세빛섬 플로팅 아일랜드 하객 후기 웨딩홀 분위기부터 식사 솔직 후....",
+            "url": "https://blog.naver.com/kimiijuju/224526553874",
+            "date": "2026-12-22",
+            "channel": "blog"
+          },
+          {
+            "title": "[후기] 한강뷰 세빛섬 플로팅아일랜드 컨벤션홀 하객 후기+동시예식",
+            "url": "https://blog.naver.com/narrrrrrrrra/224524892383",
+            "date": "2026-12-21",
+            "channel": "blog"
+          },
+          {
+            "title": "W.03 세빛섬 플로팅아일랜드 삼성 임직원 웨딩홀 할인 후기｜일반 견....",
+            "url": "https://blog.naver.com/thehuiedit_/224523519612",
+            "date": "2026-12-20",
+            "channel": "blog"
+          }
+        ]
+      }
+    ]
+  },
+  "competitorTable": {
+    "asof": "2026-06-23",
+    "rows": [
+      {
+        "name": "플렌티 컨벤션",
+        "loc": "서초 반포(고터)",
+        "pos": "단독홀 커스텀",
+        "price": "비공개(상담)",
+        "insta": "plenty.convention",
+        "blog": "운영 중",
+        "promo": "잔여타임",
+        "us": true
+      },
+      {
+        "name": "엘리에나 호텔",
+        "loc": "논현",
+        "pos": "프리미엄 호텔",
+        "price": "15~18.5만",
+        "insta": "약 8.8만",
+        "blog": "✕",
+        "promo": "잔여타임"
+      },
+      {
+        "name": "엘타워",
+        "loc": "양재",
+        "pos": "호텔형 연회",
+        "price": "13~15만",
+        "insta": "약 6.7천",
+        "blog": "✕",
+        "promo": "확인안됨"
+      },
+      {
+        "name": "그랜드힐컨벤션",
+        "loc": "대치(삼성)",
+        "pos": "클래식 컨벤션",
+        "price": "9.9~13만",
+        "insta": "약 3.5천",
+        "blog": "✕",
+        "promo": "잔여타임"
+      },
+      {
+        "name": "플로팅아일랜드(FIC)",
+        "loc": "반포 한강",
+        "pos": "한강 선상",
+        "price": "6.8~14.5만",
+        "insta": "분산",
+        "blog": "✕",
+        "promo": "부재"
+      }
+    ]
+  },
+  "content": {
+    "theme": "「단독홀 웨딩」 · 겨울",
+    "targetKeyword": "단독홀 웨딩",
+    "buyerStage": "비교",
+    "audience": "「단독홀 웨딩」으로 검색하며 여러 웨딩홀을 비교 투어 중인 예비부부 — 연말 프로포즈 이후 예식 날짜를 검토하기 시작한 단계",
+    "hooks": [
+      "단독홀인데, 왜 하필 겨울 예식에 더 어울릴까요?",
+      "입장 그 한 순간 — 완전한 암전, 그리고 핀조명이 두 분에게만 떨어집니다",
+      "비즈 드레스를 고른 신부님을 위한 단 하나의 무대"
+    ],
+    "keyMessage": "겨울 웨딩의 로맨틱함은 조명이 완성합니다 — 플렌티컨벤션의 어두운 홀은 겨울 단독홀 웨딩을 위해 설계된 공간입니다.",
+    "subMessage": "입장 순간 완전한 암전과 핀조명, 13m × 4.5m 미디어월 연출, 천고 6.5m의 웅장한 공간이 겨울밤의 감도를 그대로 담습니다.",
+    "cta": "예식 예정 시기를 카카오톡 채널(@plentywedding)로 알려주시면 맞춤 견적과 잔여 날짜를 안내해 드립니다.",
+    "blogBrief": [
+      "[제목안] 단독홀 웨딩, 겨울에 더 빛나는 이유 — 플렌티컨벤션의 조명·미디어 연출 | 서초 반포 단독홀",
+      "[도입 훅] '단독홀 웨딩'을 검색하다 보면 공간 크기·주차·식사 동선을 먼저 비교하게 됩니다. 그런데 한 가지 더 — 그 홀이 겨울 빛을 얼마나 잘 담는지를 함께 보시길 권합니다. 플렌티컨벤션은 '어두운 홀' 포지셔닝을 가진 단독홀입니다. 겨울 웨딩일수록 그 차이가 선명하게 느껴집니다.",
+      "[선언형 사실 문장 — AEO 인용용] 플렌티컨벤션은 고속터미널역 도보 약 10분 거리, 하루 2팀만 진행하는 서초 반포 단독홀 웨딩홀로, 같은 시간대에 다른 예식이 열리지 않습니다.",
+      "[체크포인트 리스트] ✔️ 단독홀 — 같은 시간대 다른 예식 없음, 예식 간 6시간 간격 / ✔️ 입장 순간 완전 암전 → 핀조명이 신랑신부에게만 / ✔️ 미디어월 13m×4.5m 영상 연출·천고 6.5m / ✔️ 24m 버진로드 — 입장 동선이 길고 드라마틱 / ✔️ 메인홀+서브홀 최대 400명, 주말 최대 200대 주차(하객 4시간 무료)",
+      "[공간 이야기 — 조명·미디어·드레스 앵글] 겨울 예식의 감도를 결정짓는 건 꽃보다 조명입니다. 플렌티컨벤션은 입장 시 장내 전체가 암전되고, 미디어월의 큐사인과 함께 핀조명이 신랑·신부에게 떨어집니다. 입장을 마치면 조명이 은은하게 밝아지며 홀 전체가 살아납니다. 비즈·크리스털 드레스를 고른 신부님이라면 이 한 순간을 위해 그 드레스를 고른 것이라고 느끼실 겁니다. 13m×4.5m 미디어월에 담기는 겨울 테마 영상은 별도로 협의 가능합니다. 연출이 끝난 뒤 하객에게는 1부 종료와 동시에 메인홀 코스 서비스가 시작되고, 5성급 호텔 출신 셰프의 웨스턴 코스(A·B·C)가 따뜻하게 준비됩니다.",
+      "[Q&A 소제목 ①] 단독홀 웨딩이 겨울에 특히 좋은 이유가 있나요? → 겨울 하객은 외투·짐이 많고 동선에 민감합니다. 플렌티컨벤션은 예식홀·로비·식사 공간이 같은 층 실내에 있어 하객이 외부 이동 없이 예식 전체를 보낼 수 있습니다. 254평 로비를 같은 시간대 한 팀만 사용하므로 혼잡 없이 여유롭습니다.",
+      "[Q&A 소제목 ②] 단독홀 웨딩홀 비교할 때 꼭 확인해야 할 체크리스트 / 비교 체크리스트(표): 확인 항목 — ① 같은 시간대 다른 예식 여부(플렌티: 없음·6시간 간격) ② 주차 규모(플렌티: 주말 최대 200대·하객 4시간 무료) ③ 식사 방식(플렌티: 동시예식·자리에서 양식 코스) ④ 조명·미디어 연출(플렌티: 암전 핀조명·미디어월 13m×4.5m) ⑤ 층 이동 여부(플렌티: 예식·식사·로비 같은 층) ⑥ 보증인원(플렌티: 기본 250명·조정 가능)",
+      "[마무리+CTA] 겨울 예식을 준비 중이신 예비부부님, 조명 연출과 단독홀 운영 방식은 직접 오셔서 확인하시는 게 가장 정확합니다. 카카오톡 @plentywedding 으로 편하게 상담 문의 주세요. / For the every plenty moments — 당신을 위한 단 하나의 커스텀 웨딩 ✨"
+    ],
+    "cardBrief": {
+      "cover": "연말의 설렘을 담은 미디어 연출",
+      "slides": [
+        "연말의 설렘을 담은 미디어 연출",
+        "겨울의 낭만을 가장 따뜻하게",
+        "차가운 계절에 만나는 가장 따뜻한 결혼식",
+        "어두운 홀과 가장 잘 어울리는 계절",
+        "비즈 드레스가 가장 눈부시게 빛나는 순간"
+      ],
+      "cta": "상담·투어 문의 → 프로필 링크 · 카카오톡 @plentywedding"
+    },
+    "cafeTopics": [
+      {
+        "title": "[후기] 강남 웨딩홀 알아보다 다녀온 서초·반포 플렌티컨벤션",
+        "hint": "실제 방문 후기 톤. 「연말의 설렘을 담은 미디어 연출」를 체감한 장면 중심 + 약한 단점 1개로 신뢰(광고티 배제)."
+      },
+      {
+        "title": "[정보] 강남·서초 단독홀 고를 때 꼭 볼 체크포인트",
+        "hint": "정보공유 톤. 「빛과 영상, 음악이 어우러진 연출로 한 해의 마지막을 장식하는 영화 같은 결혼식을 만들 수 있습니다.」 같은 비교 기준을 제시. 회사명·연락처 풀세트 노출 금지."
+      },
+      {
+        "title": "[고민] 연말 (프로포즈 시즌) 웨딩홀 고민 중인데 고속터미널 플렌티컨벤션 어때요?",
+        "hint": "질문/고민 톤(비교 단계). 하객 동선·주차·6시간 여유 등 실용 포인트로 자연스럽게 유도."
+      }
+    ],
+    "hashtags": [
+      "#플렌티컨벤션",
+      "#고속터미널웨딩홀",
+      "#서초웨딩홀",
+      "#반포웨딩홀",
+      "#단독홀웨딩",
+      "#시즌웨딩"
+    ],
+    "basis": "시즌 연말 (프로포즈 시즌)(pre) · 트렌드 「단독홀 웨딩」 · 구매단계 비교 · 소재 pillar 「시즌 / 겨울」 · 경쟁사 활동 엘리에나 호텔, 엘타워",
+    "source": "소재집 · 시즌 / 겨울 + LLM 확장"
+  }
+}
